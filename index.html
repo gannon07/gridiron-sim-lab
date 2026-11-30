@@ -2,7 +2,7 @@
 <title>Pigskin Projections</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDgwIDEwODAiPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjU0MCIgcj0iNTQwIiBmaWxsPSIjMTMyMDFhIi8+PHBhdGggZD0iTTMwMCAzNjAgTDIzMCAxODAgTDQ0MCAyOTAgWiIgZmlsbD0iI2M4NGIxYyIvPjxwYXRoIGQ9Ik03ODAgMzYwIEw4NTAgMTgwIEw2NDAgMjkwIFoiIGZpbGw9IiNjODRiMWMiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSI1ODAiIHI9IjMzMCIgZmlsbD0iI2M4NGIxYyIvPjxnIGZpbGw9IiNmZmYiPjxyZWN0IHg9IjQyMCIgeT0iMzMwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE4IiByeD0iOSIvPjxyZWN0IHg9IjQ0MSIgeT0iMzA2IiB3aWR0aD0iMTgiIGhlaWdodD0iNjYiIHJ4PSI5Ii8+PHJlY3QgeD0iNDg2IiB5PSIzMDYiIHdpZHRoPSIxOCIgaGVpZ2h0PSI2NiIgcng9IjkiLz48cmVjdCB4PSI1MzEiIHk9IjMwNiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjY2IiByeD0iOSIvPjxyZWN0IHg9IjU3NiIgeT0iMzA2IiB3aWR0aD0iMTgiIGhlaWdodD0iNjYiIHJ4PSI5Ii8+PHJlY3QgeD0iNjIxIiB5PSIzMDYiIHdpZHRoPSIxOCIgaGVpZ2h0PSI2NiIgcng9IjkiLz48L2c+PGNpcmNsZSBjeD0iNDIwIiBjeT0iNTEwIiByPSIzNiIgZmlsbD0iIzEzMjAxYSIvPjxjaXJjbGUgY3g9IjY2MCIgY3k9IjUxMCIgcj0iMzYiIGZpbGw9IiMxMzIwMWEiLz48ZWxsaXBzZSBjeD0iNTQwIiBjeT0iNjgwIiByeD0iMTYwIiByeT0iMTEwIiBmaWxsPSIjZmZmIi8+PGVsbGlwc2UgY3g9IjQ4OCIgY3k9IjY4MCIgcng9IjI4IiByeT0iNDIiIGZpbGw9IiMxMzIwMWEiLz48ZWxsaXBzZSBjeD0iNTkyIiBjeT0iNjgwIiByeD0iMjgiIHJ5PSI0MiIgZmlsbD0iIzEzMjAxYSIvPjwvc3ZnPg==">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
 <style>
 :root{
   --ground:#ffffff; --surface:#ffffff; --sunk:#eef1f4; --rule:#d6dce2; --rule-soft:#e6eaee;
@@ -252,17 +252,245 @@ nav.tabs a.navlink.nlnav{color:var(--accent)}
 .foot p{margin:0 0 8px}
 @media (max-width:600px){.meter,.hbar{grid-template-columns:1fr 1.4fr auto}.meter .mword{min-width:0}}
 </style>
-<div class="wrap">
-<header class="top">
-  <div class="brand">
-    <div class="brandrow"><span class="logo" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080"><circle cx="540" cy="540" r="540" fill="#13201a"/><path d="M300 360 L230 180 L440 290 Z" fill="#c84b1c"/><path d="M780 360 L850 180 L640 290 Z" fill="#c84b1c"/><circle cx="540" cy="580" r="330" fill="#c84b1c"/><g fill="#fff"><rect x="420" y="330" width="240" height="18" rx="9"/><rect x="441" y="306" width="18" height="66" rx="9"/><rect x="486" y="306" width="18" height="66" rx="9"/><rect x="531" y="306" width="18" height="66" rx="9"/><rect x="576" y="306" width="18" height="66" rx="9"/><rect x="621" y="306" width="18" height="66" rx="9"/></g><circle cx="420" cy="510" r="36" fill="#13201a"/><circle cx="660" cy="510" r="36" fill="#13201a"/><ellipse cx="540" cy="680" rx="160" ry="110" fill="#fff"/><ellipse cx="488" cy="680" rx="28" ry="42" fill="#13201a"/><ellipse cx="592" cy="680" rx="28" ry="42" fill="#13201a"/></svg></span><h1>Pigskin Projections</h1></div>
-    <p>Free fantasy football projections. Every player's games are simulated <b id="simsN">10,000</b> times, using the stats that actually repeat: how often a player gets the ball, how good his offense is, and whether he's healthy. Updated every day.</p>
-  </div>
-  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px"><div class="soc"><a class="iglink" href="https://www.instagram.com/pigskin_projections/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@pigskin_projections</a><a class="iglink" href="https://x.com/PigskinProj" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78L17.75 3Zm-1.08 16.17h1.7L7.4 4.73H5.58l11.09 14.44Z"/></svg>@PigskinProj</a></div><div class="meta" id="meta"></div></div>
-</header>
-<a class="nlband" href="https://pigskin-projections.kit.com/saturday" target="_blank" rel="noopener"><span class="nltxt"><b><i class="nlfree">100% Free</i>Your whole fantasy week in one free email</b><span>Every Saturday morning, with the start/sit calls up top. Unsubscribe anytime.</span></span><span class="nlbtn">Get the Free Saturday Email</span></a>
+<style id="redesign">
+/* Pigskin Projections redesign layer (Nov 2026).
+   Loaded after the page's original stylesheet; overrides look only, never ids or behaviour.
+   Applied by .github/redesign/apply.py. */
+:root{
+  --ground:#f5f6f7; --surface:#ffffff; --sunk:#eff1f3; --rule:#dfe3e7; --rule-soft:#eceff2;
+  --ink:#13201a; --ink-2:#4b5a52; --ink-3:#7c8a82;
+  --accent:#c84b1c; --accent-2:#a93d14; --accent-soft:#fbe9e1;
+  --font-d:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-b:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --shadow-1:0 1px 2px rgba(19,32,26,.05),0 1px 1px rgba(19,32,26,.03);
+  --shadow-2:0 1px 2px rgba(19,32,26,.06),0 8px 24px -8px rgba(19,32,26,.12);
+  --tabh:56px; --r:12px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--ground:#0d1210;--surface:#141b17;--sunk:#1a231e;--rule:#26312b;--rule-soft:#1f2924;--accent-2:#f39468;
+    --shadow-1:none;--shadow-2:0 8px 24px -8px rgba(0,0,0,.5)}
+}
+body{margin:0;padding:0;font-size:14.5px;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01"}
+.wrap{max-width:1280px;padding-inline:20px}
+a{color:var(--accent)}
 
+/* ---- app bar ---- */
+.appbar{background:var(--surface);border-bottom:1px solid var(--rule-soft)}
+.appbar .in{max-width:1280px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:650 17px/1 var(--font-b);letter-spacing:-.02em;margin-right:auto}
+.mark svg{width:34px;height:34px;display:block}
+.alinks{display:flex;align-items:center;gap:4px}
+.alinks a.t{font:500 14px/1 var(--font-b);color:var(--ink-2);text-decoration:none;padding:9px 11px;border-radius:8px}
+.alinks a.t:hover{background:var(--sunk);color:var(--ink)}
+.alinks a.ic{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:8px;color:var(--ink-2)}
+.alinks a.ic:hover{background:var(--sunk);color:var(--ink)}
+.alinks a.ic svg{width:18px;height:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--font-b);text-decoration:none;padding:11px 16px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap}
+.btn.pri{background:var(--accent);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.2) inset,0 6px 16px -6px rgba(200,75,28,.55)}
+.btn.pri:hover{background:var(--accent-2);transform:translateY(-1px)}
+.btn.sec{background:var(--surface);color:var(--ink);border-color:var(--rule);box-shadow:var(--shadow-1)}
+.btn.sec:hover{border-color:var(--ink-3);transform:translateY(-1px)}
+.btn:focus-visible,.alinks a:focus-visible,.mark:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn .free{font:700 11px/1 var(--font-b);letter-spacing:.04em;background:#fff;color:var(--accent);padding:4px 6px;border-radius:5px}
+
+/* ---- hero ---- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule-soft);background:
+  radial-gradient(1200px 500px at 85% 30%,rgba(200,75,28,.07),transparent 60%),var(--ground)}
+.hero .in{max-width:1280px;margin:0 auto;padding:56px 20px 40px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;position:relative}
+.hero h1{font:700 clamp(34px,4.6vw,56px)/1.02 var(--font-b);letter-spacing:-.04em;margin:0 0 18px;color:var(--ink);text-wrap:balance}
+.hero h1 b{color:var(--accent);font-weight:700}
+.hero p.lead{font-size:17px;line-height:1.55;color:var(--ink-2);max-width:54ch;margin:0 0 26px}
+.hero p.lead b{color:var(--ink);font-weight:600}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hero .viz{position:relative;height:360px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.stats{max-width:1280px;margin:0 auto;padding:0 20px 36px}
+.stats .meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;font-size:13px;color:var(--ink-3)}
+.stats .meta>div{background:var(--surface);border:1px solid var(--rule-soft);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow-1)}
+.stats .meta b{display:block;font:650 20px/1.15 var(--font-b);letter-spacing:-.02em;color:var(--ink);margin-bottom:4px}
+
+/* ---- latest articles ---- */
+.latest{margin-top:28px}
+.lhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.lhead h2{font:700 22px/1.1 var(--font-b);letter-spacing:-.03em;margin:0}
+.lhead a{font:600 14px/1 var(--font-b);text-decoration:none;color:var(--accent);padding:8px 0}
+.lhead a:hover{text-decoration:underline}
+.lgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.acard{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--rule-soft);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow-1);transition:transform .15s,box-shadow .15s,border-color .15s}
+.acard:hover{transform:translateY(-2px);box-shadow:var(--shadow-2);border-color:var(--rule)}
+.acard:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.akind{font:600 12.5px/1 var(--font-b);color:var(--accent)}
+.acard b{font:650 17px/1.25 var(--font-b);letter-spacing:-.02em;text-wrap:balance}
+.asum{font-size:13.5px;line-height:1.5;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.adate{font-size:12.5px;color:var(--ink-3);margin-top:auto;padding-top:4px}
+.alinks a.t svg{width:16px;height:16px;vertical-align:-3px;margin-right:5px}
+.alinks a.art{color:var(--ink);font-weight:600}
+nav.tabs a.navlink.artnav{color:var(--accent);font-weight:600}
+nav.tabs a.navlink.artnav svg{opacity:1}
+
+/* ---- tabs bar (sticky) ---- */
+.tabsbar{position:sticky;top:0;z-index:6;background:color-mix(in srgb,var(--ground) 82%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--rule-soft)}
+.tabsbar .in{max-width:1280px;margin:0 auto;padding:0 20px}
+nav.tabs{margin:0;gap:2px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;height:var(--tabh);align-items:center}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs button,nav.tabs a.navlink{font:550 14px/1 var(--font-b);letter-spacing:-.005em;text-transform:none;padding:10px 13px;border:0;border-radius:9px;color:var(--ink-2);display:inline-flex;align-items:center;gap:7px;white-space:nowrap;border-bottom:0;transition:background .15s,color .15s}
+nav.tabs button svg,nav.tabs a.navlink svg{width:16px;height:16px;opacity:.75}
+nav.tabs button:hover,nav.tabs a.navlink:hover{background:var(--sunk);color:var(--ink)}
+nav.tabs button[aria-selected="true"]{background:var(--ink);color:var(--surface)}
+nav.tabs button[aria-selected="true"] svg{opacity:1}
+nav.tabs .sep{flex:1}
+
+/* ---- email band ---- */
+.nlband{margin:16px 0 0;padding:20px 24px;border-radius:16px;background:
+  radial-gradient(500px 200px at 100% 0%,rgba(255,255,255,.18),transparent 60%),linear-gradient(135deg,#d2551f,#b8431a);box-shadow:0 10px 30px -12px rgba(200,75,28,.6)}
+.nltxt b{font:650 21px/1.2 var(--font-b);text-transform:none;letter-spacing:-.02em}
+.nlfree{font:700 11px/1 var(--font-b);letter-spacing:.04em;padding:5px 7px;border-radius:5px;vertical-align:3px}
+.nlbtn{font:600 15px/1 var(--font-b);text-transform:none;letter-spacing:0;border-radius:10px;padding:13px 18px}
+
+/* ---- league card ---- */
+.leaguebar{margin-top:16px;background:var(--surface);border:1px solid var(--rule-soft);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow-1);gap:12px 22px}
+.leaguebar .lghead{display:flex;flex-direction:column;gap:2px;margin-right:6px}
+.leaguebar .lghead b{font:650 15px/1.1 var(--font-b);letter-spacing:-.01em}
+.leaguebar .lghead span{font-size:12px;color:var(--ink-3)}
+.ctl label,.lbl{font:500 12.5px/1 var(--font-b);letter-spacing:0;text-transform:none;color:var(--ink-3)}
+.seg{border:1px solid var(--rule);border-radius:10px;padding:3px;gap:2px;background:var(--sunk)}
+.seg button{font:550 13px/1 var(--font-b);padding:8px 11px;border:0;border-radius:7px;color:var(--ink-2)}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(19,32,26,.12),0 0 0 1px var(--rule)}
+input[type=search],select,.leaguebar input[type=text]{font:14px var(--font-b);padding:9px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink)}
+input[type=search]:focus,select:focus,.leaguebar input[type=text]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.chip{font:550 12.5px/1 var(--font-b);padding:8px 11px;border-radius:8px;border-color:var(--rule);transition:border-color .15s,background .15s}
+.chip:hover{border-color:var(--ink-3)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink);box-shadow:none}
+.toggle{font-size:13px}
+
+/* ---- panes, controls ---- */
+section.pane{padding-top:22px}
+.controls{top:var(--tabh);background:color-mix(in srgb,var(--ground) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:0;padding-block:12px;margin-inline:-4px;padding-inline:4px}
+.welcome{border-radius:16px;border-color:var(--rule-soft);padding:16px 20px;box-shadow:var(--shadow-1)}
+.welcome .wtop b{font:650 15px/1.2 var(--font-b)}
+.note{font-size:13px}
+
+/* ---- tables ---- */
+.tablewrap{border-radius:var(--r);border-color:var(--rule-soft);box-shadow:var(--shadow-2)}
+table.rank th{font:550 11.5px/1.1 var(--font-b);letter-spacing:.01em;text-transform:none;color:var(--ink-3);padding:12px 10px;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(6px)}
+table.rank td{padding:9px 10px;border-bottom-color:var(--rule-soft)}
+tr.row td{transition:background .12s}
+tr.row:hover td,tr.row.open td{background:color-mix(in srgb,var(--accent) 4%,var(--surface))}
+.rk{font:600 15px/1 var(--font-b);color:var(--ink-3)}
+.proj{font:650 18px/1 var(--font-b);letter-spacing:-.02em}
+.pos{font:650 10.5px/1 var(--font-b);padding:4px 6px;border-radius:5px}
+.pill{border-radius:5px;font-weight:550}
+.details td{background:var(--sunk)}
+.det h4,table.mini th{font:550 12px/1.1 var(--font-b);letter-spacing:0;text-transform:none}
+tr.tierdiv td{background:var(--ground)}
+tr.tierdiv td span:first-child{font:650 12.5px/1 var(--font-b);letter-spacing:.01em;text-transform:none}
+.tierchip,.tier,.tag{text-transform:none;letter-spacing:0;border-radius:5px}
+
+/* ---- cards & headings ---- */
+.card,.xcard,.tagcard,.verdict{border-radius:16px;border-color:var(--rule-soft);box-shadow:var(--shadow-1);padding:18px 20px}
+.card h3,.xcard h3,.verdict h3{font:650 18px/1.2 var(--font-b);text-transform:none;letter-spacing:-.02em}
+h2.sec{font:700 28px/1.1 var(--font-b);text-transform:none;letter-spacing:-.03em;margin:6px 0 8px}
+.tagcard b,.bignum{font-family:var(--font-b);font-weight:700;letter-spacing:-.03em}
+.tot b,.hbar b{font-family:var(--font-b);font-weight:650;letter-spacing:-.02em}
+.tot div{border-radius:10px}
+.mtrack,.vbar{border-radius:6px}
+.pitem,.sugg{border-radius:10px}
+#notepop{border-radius:14px;box-shadow:0 18px 40px -12px rgba(0,0,0,.3)}
+.tip{border-radius:8px}
+
+/* ---- footer ---- */
+.foot{margin-top:56px;padding:28px 0 40px;border-top:1px solid var(--rule-soft);max-width:none;display:grid;gap:4px}
+.foot p{max-width:90ch}
+.footbrand{display:flex;align-items:center;gap:10px;font:650 15px/1 var(--font-b);color:var(--ink);margin-bottom:10px}
+.footbrand svg{width:28px;height:28px}
+
+/* ---- entrance motion ---- */
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.hero h1,.hero p.lead,.hero .ctas,.stats .meta>div{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+.hero p.lead{animation-delay:.06s}.hero .ctas{animation-delay:.12s}
+.stats .meta>div:nth-child(2){animation-delay:.05s}.stats .meta>div:nth-child(3){animation-delay:.1s}.stats .meta>div:nth-child(4){animation-delay:.15s}
+section.pane:not([hidden]){animation:rise .35s ease both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* ---- responsive ---- */
+@media (max-width:900px){
+  .hero .in{grid-template-columns:1fr;padding-top:36px}
+  .hero .viz{height:220px;order:-1;margin-bottom:-8px}
+  .stats .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .alinks a.t:not(.art){display:none}
+  .lgrid{grid-template-columns:minmax(0,1fr);}
+  .lgrid .acard:nth-child(n+3){display:none}
+}
+@media (max-width:600px){
+  .wrap{padding-inline:14px}
+  .appbar .in{padding:10px 14px;gap:8px}
+  .mark span{display:none}
+  .alinks a.ic{width:34px;height:34px}
+  .alinks a.art{padding:9px 6px}
+  .alinks a.t svg{display:none}
+  .appbar .btn.pri{padding:10px 12px;font-size:13px}
+  .appbar .btn.pri .long{display:none}
+  .hero .in{padding:24px 14px 28px}
+  .hero p.lead{font-size:15.5px}
+  .hero .ctas .btn{flex:1;justify-content:center}
+  .stats{padding:0 14px 24px}
+  .tabsbar .in{padding:0 8px}
+  nav.tabs button,nav.tabs a.navlink{padding:9px 11px}
+  .leaguebar{padding:14px}
+  .leaguebar .lghead{width:100%}
+  .controls{position:static}
+}
+</style>
+<div class="appbar"><div class="in">
+  <a class="mark" href="https://pigskinprojections.com/" aria-label="Pigskin Projections home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080"><circle cx="540" cy="540" r="540" fill="#13201a"/><path d="M300 360 L230 180 L440 290 Z" fill="#c84b1c"/><path d="M780 360 L850 180 L640 290 Z" fill="#c84b1c"/><circle cx="540" cy="580" r="330" fill="#c84b1c"/><g fill="#fff"><rect x="420" y="330" width="240" height="18" rx="9"/><rect x="441" y="306" width="18" height="66" rx="9"/><rect x="486" y="306" width="18" height="66" rx="9"/><rect x="531" y="306" width="18" height="66" rx="9"/><rect x="576" y="306" width="18" height="66" rx="9"/><rect x="621" y="306" width="18" height="66" rx="9"/></g><circle cx="420" cy="510" r="36" fill="#13201a"/><circle cx="660" cy="510" r="36" fill="#13201a"/><ellipse cx="540" cy="680" rx="160" ry="110" fill="#fff"/><ellipse cx="488" cy="680" rx="28" ry="42" fill="#13201a"/><ellipse cx="592" cy="680" rx="28" ry="42" fill="#13201a"/></svg><span>Pigskin Projections</span></a>
+  <div class="alinks">
+    <a class="t art" href="https://pigskinprojections.com/articles/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>Articles</a>
+    <a class="t" href="https://ko-fi.com/pigskinprojections" target="_blank" rel="noopener">Tip Jar</a>
+    <a class="t" href="https://tally.so/r/pex4v8" target="_blank" rel="noopener">Send a Suggestion</a>
+    <a class="ic" href="https://www.instagram.com/pigskin_projections/" target="_blank" rel="noopener" aria-label="Instagram @pigskin_projections"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a class="ic" href="https://x.com/PigskinProj" target="_blank" rel="noopener" aria-label="X @PigskinProj"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78L17.75 3Zm-1.08 16.17h1.7L7.4 4.73H5.58l11.09 14.44Z"/></svg></a>
+  </div>
+  <a class="btn pri" href="https://pigskin-projections.kit.com/saturday" target="_blank" rel="noopener"><span class="free">FREE</span><span class="long">Saturday </span>Email</a>
+</div></div>
+
+<section class="hero"><div class="in">
+  <div>
+    <h1>Free Fantasy Football Projections, <b>Updated Every Day</b></h1>
+    <p class="lead">Every player's games are simulated <b id="simsN">10,000</b> times, using the stats that actually repeat: how often a player gets the ball, how good his offense is, and whether he's healthy.</p>
+    <div class="ctas">
+      <a class="btn pri" href="#tabs" id="goRank">See This Week's Rankings</a>
+      <a class="btn sec" href="https://pigskin-projections.kit.com/saturday" target="_blank" rel="noopener">Get the Free Saturday Email</a>
+    </div>
+  </div>
+  <div class="viz" aria-hidden="true"><canvas id="ballviz"></canvas></div>
+</div></section>
+<div class="stats"><div class="meta" id="meta"></div>
+<!--rd:latest--><section class="latest" aria-labelledby="latestH"><div class="lhead"><h2 id="latestH">Latest Articles</h2><a href="https://pigskinprojections.com/articles/">See All Articles</a></div>
+<div class="lgrid">
+<a class="acard" href="https://pigskinprojections.com/articles/ros-risers-fallers-week-12-2026/"><span class="akind">Risers and Fallers</span><b>Risers, Fallers and Trade Targets After Week 11</b><span class="asum">Jonah Coleman jumped 14 spots in our rest-of-season rankings and DeVonta Smith rose after a 200-yard Thanksgiving, while J.K. Dobbins and Nico Collins slid. Plus three players to trade for and three to sell.</span><span class="adate">November 27, 2026</span></a>
+<a class="acard" href="https://pigskinprojections.com/articles/week-12-start-sit-2026/"><span class="akind">Start/Sit</span><b>Week 12 Start/Sit Calls</b><span class="asum">Five players to start this week, led by C.J. Stroud and Emmett Johnson, and five to bench, including Patrick Mahomes. Plus three hurt players to start if they&#x27;re cleared, led by Harold Fannin Jr.</span><span class="adate">November 26, 2026</span></a>
+<a class="acard" href="https://pigskinprojections.com/articles/week-11-report-card-2026/"><span class="akind">Report Card</span><b>Week 11 Report Card</b><span class="asum">We grade our own predictions every week. Week 11: last Thursday&#x27;s start/sit post went 4 for 9 for the second week in a row, while the model&#x27;s overall start/sit calls were right 64% of the time and 79% of players finished inside their range. Here are the misses we own and the big games we didn&#x27;t see coming.</span><span class="adate">November 24, 2026</span></a>
+</div></section><!--/rd:latest-->
+</div>
+
+<div class="tabsbar" id="tabs"><div class="in">
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" aria-selected="true" data-tab="rank" id="tab-rank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h11M4 18h6"/></svg>Rankings</button>
+  <button role="tab" aria-selected="false" data-tab="compare" id="tab-compare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h13l-3-3M17 17H4l3 3"/></svg>Compare</button>
+  <button role="tab" aria-selected="false" data-tab="dfs" id="tab-dfs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>DFS</button>
+  <button role="tab" aria-selected="false" data-tab="props" id="tab-props"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg>Props</button>
+  <button role="tab" aria-selected="false" data-tab="stats" id="tab-stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg>What predicts</button>
+  <button role="tab" aria-selected="false" data-tab="inj" id="tab-inj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>Injuries</button>
+  <button role="tab" aria-selected="false" data-tab="acc" id="tab-acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.3 4.6-4.9"/></svg>Does it work?</button>
+  <span class="sep"></span>
+  <a class="navlink artnav" href="https://pigskinprojections.com/articles/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>Articles</a>
+</nav>
+</div></div>
+
+<div class="wrap">
 <div class="leaguebar" id="leaguebar">
+  <div class="lghead"><b>Your League</b><span>Saved on this device</span></div>
   <div class="ctl"><span class="lbl">My leagues</span><div class="seg" id="lgSel"></div></div>
   <div class="ctl"><label for="lgName">League name</label><input type="text" id="lgName" maxlength="24"></div>
   <div class="ctl"><span class="lbl">Scoring</span><div class="seg" id="fmt"><button data-v="std">Standard</button><button data-v="half">Half PPR</button><button data-v="ppr">PPR</button></div></div>
@@ -270,20 +498,7 @@ nav.tabs a.navlink.nlnav{color:var(--accent)}
   <div class="ctl" id="sfCtl"><span class="lbl">QBs</span><div class="seg" id="sf"><button data-v="0">1QB</button><button data-v="1">Superflex</button></div></div>
   <span class="small" id="rosterCount"></span>
 </div>
-
-<nav class="tabs" role="tablist" aria-label="Sections">
-  <button role="tab" aria-selected="true" data-tab="rank" id="tab-rank">Rankings</button>
-  <button role="tab" aria-selected="false" data-tab="compare" id="tab-compare">Compare</button>
-  <button role="tab" aria-selected="false" data-tab="dfs" id="tab-dfs">DFS</button>
-  <button role="tab" aria-selected="false" data-tab="props" id="tab-props">Props</button>
-  <button role="tab" aria-selected="false" data-tab="stats" id="tab-stats">What predicts</button>
-  <button role="tab" aria-selected="false" data-tab="inj" id="tab-inj">Injuries</button>
-  <button role="tab" aria-selected="false" data-tab="acc" id="tab-acc">Does it work?</button>
-  <a class="navlink" href="https://pigskinprojections.com/articles/">Articles</a>
-  <a class="navlink nlnav" href="https://pigskin-projections.kit.com/saturday" target="_blank" rel="noopener">Free Saturday Email</a>
-  <a class="navlink" href="https://ko-fi.com/pigskinprojections" target="_blank" rel="noopener">Tip Jar</a>
-  <a class="navlink" href="https://tally.so/r/pex4v8" target="_blank" rel="noopener">Send a Suggestion</a>
-</nav>
+<a class="nlband" href="https://pigskin-projections.kit.com/saturday" target="_blank" rel="noopener"><span class="nltxt"><b><i class="nlfree">100% Free</i>Your whole fantasy week in one free email</b><span>Every Saturday morning, with the start/sit calls up top. Unsubscribe anytime.</span></span><span class="nlbtn">Get the Free Saturday Email</span></a>
 
 <section class="pane" id="pane-rank">
   <div class="welcome" id="welcome"></div>
@@ -305,7 +520,7 @@ nav.tabs a.navlink.nlnav{color:var(--accent)}
 <section class="pane" id="pane-stats" hidden></section>
 <section class="pane" id="pane-inj" hidden></section>
 <section class="pane" id="pane-acc" hidden></section>
-<footer class="foot" id="footer"></footer>
+<div class="foot"><div class="footbrand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080"><circle cx="540" cy="540" r="540" fill="#13201a"/><path d="M300 360 L230 180 L440 290 Z" fill="#c84b1c"/><path d="M780 360 L850 180 L640 290 Z" fill="#c84b1c"/><circle cx="540" cy="580" r="330" fill="#c84b1c"/><g fill="#fff"><rect x="420" y="330" width="240" height="18" rx="9"/><rect x="441" y="306" width="18" height="66" rx="9"/><rect x="486" y="306" width="18" height="66" rx="9"/><rect x="531" y="306" width="18" height="66" rx="9"/><rect x="576" y="306" width="18" height="66" rx="9"/><rect x="621" y="306" width="18" height="66" rx="9"/></g><circle cx="420" cy="510" r="36" fill="#13201a"/><circle cx="660" cy="510" r="36" fill="#13201a"/><ellipse cx="540" cy="680" rx="160" ry="110" fill="#fff"/><ellipse cx="488" cy="680" rx="28" ry="42" fill="#13201a"/><ellipse cx="592" cy="680" rx="28" ry="42" fill="#13201a"/></svg>Pigskin Projections</div><footer id="footer"></footer></div>
 </div>
 <div class="tip" id="tip" hidden></div>
 <div id="notepop" role="dialog" aria-label="Projection notes" hidden></div>
@@ -1859,4 +2074,77 @@ renderExtras();
 if (location.hash && TABS.includes(location.hash.slice(1))) openTab(location.hash.slice(1));
 </script>
 
+<script id="redesign-js">
+/* Pigskin Projections redesign: hero football animation + tab scrolling. Applied by .github/redesign/apply.py. */
+(function(){
+  var go = document.getElementById('goRank');
+  if (go) go.addEventListener('click', function(e){ e.preventDefault(); var t=document.getElementById('tab-rank'); if(t) t.click();
+    document.getElementById('tabs').scrollIntoView({behavior:'smooth', block:'start'}); });
+
+  document.querySelectorAll('nav.tabs button').forEach(function(b){ b.addEventListener('click', function(){
+    var bar = document.getElementById('tabs'); if (bar.getBoundingClientRect().top > 1) bar.scrollIntoView({behavior:'smooth', block:'start'}); }); });
+  var cv = document.getElementById('ballviz'); if (!cv || !cv.getContext) return;
+  var ctx = cv.getContext('2d'), dots = [], W = 0, H = 0, dpr = 1, mx = -1e4, my = -1e4, run = true, t0 = performance.now();
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function css(v, f){ var s = getComputedStyle(document.documentElement).getPropertyValue(v).trim(); return s || f; }
+  function hexA(hex, a){ var m = hex.replace('#',''); if (m.length===3) m = m.split('').map(function(c){return c+c;}).join('');
+    var n = parseInt(m,16); return 'rgba('+(n>>16&255)+','+(n>>8&255)+','+(n&255)+','+a+')'; }
+  var ACC, INK, G, BALL;
+
+  function build(){
+    var r = cv.getBoundingClientRect(); W = r.width; H = r.height; dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    ACC = css('--accent', '#c84b1c'); INK = css('--ink-3', '#7c8a82');
+    dots = [];
+    var cx = W*0.52, cy = H*0.5, hw = Math.min(W*0.46, H*0.95), hh = hw*0.5;   // football half-width / half-height
+    var R = hw*hw/(2*hh)+hh/2, d = R-hh;                                        // lens from two circles
+    G = {cx:cx, cy:cy}; BALL = {hw:hw, hh:hh, ang:-0.32};
+    var ang = -0.32, ca = Math.cos(ang), sa = Math.sin(ang);
+    var gap = W < 500 ? 9 : 11;
+    for (var y = -H; y < H*2; y += gap) for (var x = -W*0.2; x < W*1.2; x += gap){
+      var dx = x-cx, dy = y-cy, u = dx*ca + dy*sa, v = -dx*sa + dy*ca;           // ball frame
+      var inBall = (u*u + (v-d)*(v-d) < R*R) && (u*u + (v+d)*(v+d) < R*R);
+      if (x < -6 || x > W+6 || y < -6 || y > H+6) continue;
+      if (inBall){
+      }
+      var edge = inBall ? 0 : Math.min(1, Math.hypot(u/hw, v/hh) - 1);
+      if (!inBall && edge > 0.9) continue;
+      dots.push({x:x, y:y, ox:0, oy:0, ball:inBall, ph:(u/hw)*2.2 + (v/hh)*0.8, a: inBall ? 1 : 0.32*(1-edge/0.9)});
+    }
+  }
+
+  function frame(now){
+    if (!run) return;
+    var t = (now - t0)/1000;
+    ctx.clearRect(0,0,W,H);
+    for (var i = 0; i < dots.length; i++){
+      var p = dots[i], tx = 0, ty = 0;
+      var dx = p.x - mx, dy = p.y - my, dd = dx*dx + dy*dy;
+      if (dd < 8100){ var f = (1 - Math.sqrt(dd)/90)*5; var l = Math.sqrt(dd)||1; tx = dx/l*f; ty = dy/l*f; }   // calm push, max 5px
+      p.ox += (tx - p.ox)*0.08; p.oy += (ty - p.oy)*0.08;
+      var w = still ? 0.5 : 0.5 + 0.5*Math.sin(t*1.1 - p.ph);
+      var rad, col;
+      if (p.ball){ rad = 1.5 + w*1.5; col = hexA(ACC, 0.55 + w*0.45); }
+      else { rad = 1.1; col = hexA(INK, p.a*(0.5 + w*0.5)); }
+      ctx.beginPath(); ctx.arc(p.x + p.ox, p.y + p.oy, rad, 0, 6.2832); ctx.fillStyle = col; ctx.fill();
+    }
+    // laces
+    ctx.save(); ctx.translate(G.cx, G.cy); ctx.rotate(BALL.ang);
+    ctx.strokeStyle = 'rgba(255,255,255,.95)'; ctx.lineCap = 'round';
+    ctx.shadowColor = 'rgba(19,32,26,.18)'; ctx.shadowBlur = 6;
+    var lw = Math.max(4, BALL.hh*0.085); ctx.lineWidth = lw;
+    ctx.beginPath(); ctx.moveTo(-BALL.hw*0.36, 0); ctx.lineTo(BALL.hw*0.36, 0); ctx.stroke();
+    ctx.lineWidth = lw*0.85;
+    for (var k = -3; k <= 3; k++){ var lu = k*BALL.hw*0.1; ctx.beginPath(); ctx.moveTo(lu, -BALL.hh*0.17); ctx.lineTo(lu, BALL.hh*0.17); ctx.stroke(); }
+    ctx.restore();
+    if (!still) requestAnimationFrame(frame);
+  }
+  build(); requestAnimationFrame(frame);
+  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){ build(); if (still) requestAnimationFrame(frame); }, 150); });
+  cv.parentNode.addEventListener('pointermove', function(e){ var r = cv.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; });
+  cv.parentNode.addEventListener('pointerleave', function(){ mx = my = -1e4; });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ var vis = es[0].isIntersecting;
+    if (vis && !run){ run = true; if (!still) requestAnimationFrame(frame); } else if (!vis) run = false; }).observe(cv);
+})();
+</script>
 </body></html>

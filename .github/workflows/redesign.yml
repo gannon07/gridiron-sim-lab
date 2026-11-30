@@ -1,0 +1,30 @@
+# Re-applies the site redesign whenever the daily routine or the articles routines push a new page.
+name: Apply redesign
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'articles/**', '.github/redesign/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: redesign
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply redesign to index.html
+        run: python3 .github/redesign/apply.py index.html
+      - name: Commit and rebuild the site if the page changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Nothing to change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Apply redesign"
+          git push
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "Pages build request skipped"
